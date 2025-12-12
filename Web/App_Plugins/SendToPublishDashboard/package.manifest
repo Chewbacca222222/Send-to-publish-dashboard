@@ -1,0 +1,17 @@
+{
+    "dashboards":  [
+        {
+            "alias": "sendToPublishDashboard",
+            "view":  "/App_Plugins/SendToPublishDashboard/dashboard.html",
+            "sections":  [ "content" ],
+            "weight": -10,
+            "access": [
+                { "grant": "editor" },
+                { "grant": "admin" }
+            ]
+        }
+    ],
+    "javascript": [
+        "~/App_Plugins/SendToPublishDashboard/dashboard.controller.js"
+    ]
+}

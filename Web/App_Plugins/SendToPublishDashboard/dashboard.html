@@ -1,0 +1,26 @@
+﻿<div ng-controller="SendToPublishDashboardController">
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Node</th>
+                <th>User</th>
+                <th>Date</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr ng-repeat="item in contentNodes">
+                <td>
+                    <a class="btn-link -underline" href="#/content/content/edit/{{item.nodeId}}">
+                        {{item.nodeName || "Unnamed Node"}}
+                    </a>
+                </td>
+                <td>
+                    <a class="btn-link -underline" href="#/users/users/user/{{item.userId}}">
+                        {{item.userName || "Unknown User"}}
+                    </a>
+                </td>
+                <td>{{item.date | date:'medium'}}</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
